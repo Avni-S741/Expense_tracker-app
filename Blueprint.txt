@@ -1,0 +1,18 @@
+___E-T-P___
+>>Weather checking feature
+-warning msg (!!when exceeding a set ammount!!)
+>Add expense ✅
+(Date,Category,Expense,Item)
+>View expenses ✅
+(Table of expenses)
+>Edit/Delete expense ✅
+>Summary/Sum of expenses ✅
+(Category-wise total, Total expenditure)
+>Exit
+
+__Future-Ammendments__
+*>Monthly-Limit
+*>Manage Reminders
+(Add Reminders,View Reminders,Delete Reminders)*
+
+
